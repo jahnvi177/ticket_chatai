@@ -1,0 +1,5 @@
+conversation,category,sentiment,severity
+"Battery not charging","Technical","Negative","High"
+" deOrderlayed by 5 days","Shipping","Negative","Medium"
+"Refund not received","Billing","Angry","High"
+"Website not working","Technical","Critical","Critical"
